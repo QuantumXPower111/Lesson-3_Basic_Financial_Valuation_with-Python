@@ -943,6 +943,5 @@ Computer Science Curriculum, Chapter 2.
 
 ---
 
-*Last Updated: January 2024*  
+*Last Updated: January 2026*  
 *Version: 3.0*  
-*Next Lesson: Options Pricing & Derivatives*
